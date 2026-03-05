@@ -1,0 +1,20 @@
+1. How to Build
+ - get Toolchain (arm-eabi-4.7)
+    : From android git server , codesourcery and etc ..
+  
+ - edit Makefile
+    edit target architecture.
+      - ARCH = arm
+    edit "CROSS_COMPILE" to right toolchain path(You downloaded).
+      Ex)  CROSS_COMPILE= $(android platform directory you download)/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.7/bin/arm-eabi-
+      Ex)  CROSS_COMPILE=/usr/local/toolchain/arm-eabi-4.7/bin/arm-eabi-          // check the location of toolchain
+   
+  $ make gtel3g-dt_hw07_defconfig
+  $ make
+
+2. Output files
+ - Kernel : arch/arm/boot/Image
+ - module : drivers/*/*.ko
+
+3. How to Clean 
+  $ make clean
